@@ -1,22 +1,37 @@
 <html>
     <style>
         body{
-            background-color:purple;
-            background-image:url("https://wallpapers.com/images/featured/imagens-de-paisagens-a3hr6gk3xfx36dyg.jpg");
-            background-size:119%;
+            background-color:green;
+            background-image:url(https://images.ctfassets.net/nnkxuzam4k38/1J6b82cZQYoPFz9Uv3T8xu/24d1b92f09c9232535565d5378502604/samuel-zeller-medium-b832fe04.jpg);
+            background-size:112%;
             background-repeat:no-repeat;
         }
         div{
-            background-color:darkblue;
+            background-color:purple;
             width:80%;
             height:80px;
             color:white;
             margin-left:10%;
+        }
+        #azul{
+            background-color:blue;
+            width:50%;
+        }
+        #branco{
+            background-color:white;
+            width:50%;
+        }
+        #vermelho{
+            background-color:red;
+            width:50%;
         }
     </style>
     <body>
         <div>
             <p>Meu primeiro site com div</p>
         </div>
+        <div id="azul"></div>
+        <div id="branco"></div>
+        <div id="vermelho"></div>
     </body>
 </html>
